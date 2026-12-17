@@ -9,7 +9,7 @@ repository = "https://github.com/gakusyun/gongwen"
 keywords = ["chinese", "document", "template"]
 categories = ["report"]
 disciplines = ["education", "computer-science"]
-compiler = "0.14.2"
+compiler = "0.15.2"
 
 [template]
 path = "template"
